@@ -23,6 +23,7 @@
 body {
   min-height: 100vh;
   font-family: Georgia, serif;
+  background: var(--violet-deep);
   color: var(--creme);
   padding: 40px 20px;
   text-align: center;
@@ -66,7 +67,7 @@ h1 span {
   font-size: 1.5rem;
   margin-top: 10px;
   margin-bottom: 30px;
-  color: var(--violet-dark);
+  color: var(--creme);
 }
 /* lien */
 #lien {
@@ -74,7 +75,7 @@ h1 span {
   max-width: 650px;
   margin: 20px auto;
   padding: 15px 15px;
-  border: 2px solid var(--lavande);
+  border: 2px solid #f2c96b;
   border-radius: 15px;
   background: var(--violet-dark);
   cursor: pointer;
@@ -100,7 +101,7 @@ h1 span {
 
 .caseJour {
   background: var(--violet-dark);
-  border: 2px solid var(--lavande);
+  border: 2px solid #f2c96b;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -119,7 +120,7 @@ h1 span {
 .verrouillage {
   background: var(--lavande);
   color: #3a587f;
-  border-color: var(--lilas);
+  border-color: #f2c96b;
   cursor: not-allowed;
   box-shadow: none;
 }
@@ -150,7 +151,7 @@ h1 span {
   width: 100%;
   max-width: 420px;
   padding: 40px 25px;
-  border: 2px solid var(--lilas);
+  border: 2px solid #f2c96b;
   border-radius: 20px;
   text-align: center;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
@@ -198,7 +199,7 @@ h1 span {
   #lien:hover {
     transform: translateY(-6px);
     background: var(--mauve);
-    border: 2px solid var(--lavande);
+    border: 2px solid #f2c96b;
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
   }
   .caseJour:hover {
